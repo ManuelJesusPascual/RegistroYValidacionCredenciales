@@ -1,0 +1,6 @@
+out/
+*.class
+*.iml
+.idea/
+.serena/
+*.cred
